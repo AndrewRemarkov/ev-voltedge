@@ -1,0 +1,14 @@
+:root {
+  --font-family: 'Syne', sans-serif;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-toxicity: #e9ff61;
+  --subtext-color: #999999;
+  --white-transparent-1: #ffffff80;
+  --white-transparent-2: #ffffff1a;
+
+  --gradient: linear-gradient(180deg, #E9E9E9 40%, #FFF 100%);
+
+  --section-padding-y: 15px;
+}
